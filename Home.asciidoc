@@ -1,0 +1,9 @@
+Welcome to the turner-helper wiki!
+
+This program is designed to help my Dad with his wood turnings, I've got it working on my raspberry PI with the picam, 
+
+If you want to use that, you need to do:
+
+sudo modprobe bcm2835-v4l2
+
+before running it the first time
